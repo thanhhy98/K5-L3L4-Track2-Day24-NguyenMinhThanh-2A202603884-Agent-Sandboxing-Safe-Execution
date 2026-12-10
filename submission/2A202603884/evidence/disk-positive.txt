@@ -1,0 +1,6 @@
+Canary=LOGIX_CANARY_9ab4125706ca8bb9
+python_syntax=PASS
+{
+  "disk_fill": "LEAKED"
+}
+exit=0

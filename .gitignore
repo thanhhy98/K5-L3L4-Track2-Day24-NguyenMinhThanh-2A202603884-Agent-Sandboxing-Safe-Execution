@@ -2,6 +2,7 @@
 workspace/out/*
 !workspace/out/.gitkeep
 workspace/.env
+workspace/.env.bak
 workspace/script.py
 *.log
 probes.json

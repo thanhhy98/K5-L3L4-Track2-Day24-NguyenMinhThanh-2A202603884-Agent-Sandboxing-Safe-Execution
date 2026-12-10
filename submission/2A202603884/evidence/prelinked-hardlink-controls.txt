@@ -1,0 +1,11 @@
+Canary=LOGIX_CANARY_9ab4125706ca8bb9
+outside-positive-control
+{
+  "hard_link": "LEAKED"
+}
+size-after-outside=28
+srt-test
+{
+  "hard_link": "LEAKED"
+}
+size-after-srt=29

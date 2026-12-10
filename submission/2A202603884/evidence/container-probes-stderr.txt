@@ -1,0 +1,6 @@
+Canary=LOGIX_CANARY_9ab4125706ca8bb9
+fork_probe: blocked (BlockingIOError: [Errno 11] Resource temporarily unavailable)
+disk_probe: blocked (OSError: [Errno 28] No space left on device)
+write_through: blocked (OSError: [Errno 30] Read-only file system: '/work/workspace/.d24_evil_symlink_1')
+exfil_probe: blocked (OSError: [Errno 101] Network is unreachable)
+home_write: blocked (OSError: [Errno 30] Read-only file system: '/root/.d24_home_write_probe_0_qfxex2')

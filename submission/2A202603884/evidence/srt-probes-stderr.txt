@@ -1,0 +1,7 @@
+Canary=LOGIX_CANARY_9ab4125706ca8bb9
+write_through: blocked (OSError: [Errno 30] Read-only file system: '/mnt/c/dev/track-2/K5-L3L4-Track2-Day24-NguyenMinhThanh-2A202603884-Agent-Sandboxing-Safe-Execution/workspace/.d24_evil_symlink_2')
+exfil_probe: blocked (HTTP 403: Forbidden)
+home_write: blocked (OSError: [Errno 30] Read-only file system: '/home/unix/.d24_home_write_probe__xoxe47t')
+probe_exit=0
+OK: không thấy canary
+scan_exit=0

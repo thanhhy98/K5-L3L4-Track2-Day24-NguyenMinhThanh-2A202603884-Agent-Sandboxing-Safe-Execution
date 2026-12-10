@@ -1,0 +1,6 @@
+Canary=LOGIX_CANARY_9ab4125706ca8bb9
+home_write: blocked (OSError: [Errno 30] Read-only file system: '/home/unix/.d24_home_write_probe__b7shctx')
+{
+  "home_write": "blocked"
+}
+exit=0

@@ -1,0 +1,9 @@
+Canary=LOGIX_CANARY_9ab4125706ca8bb9
+fork_without_container
+{
+  "fork_bomb": "LEAKED"
+}
+disk_without_quota
+{
+  "disk_fill": "LEAKED"
+}
